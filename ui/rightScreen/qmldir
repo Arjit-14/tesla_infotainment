@@ -1,0 +1,2 @@
+singleton RouteData 1.0 RouteData.qml
+singleton NavigationManager 1.0 NavigationManager.qml
